@@ -196,7 +196,6 @@ However, we excluded all black empty masks and their corresponding images,
 Please note that commercial use of this dataset is prohibited.</b>
 <br>
 <br>
-<h3>2.3 Tran Images and Masks Sample </h3>
 <b>Train_images_sample</b><br>
 <img src="./projects/TensorFlowFlexUNet/ISLES-2022-Stroke-MRI/asset/train_images_sample.png" width="1024" height="auto">
 <br>
