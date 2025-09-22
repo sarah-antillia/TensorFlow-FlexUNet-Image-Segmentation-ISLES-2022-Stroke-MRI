@@ -10,7 +10,7 @@ our <a href="./src/TensorFlowFlexUNet.py">TensorFlowFlexUNet</a>
  (<b>TensorFlow Flexible UNet Image Segmentation Model for Multiclass</b>)
 , and a 512x512 pixels PNG dataset <a href="https://drive.google.com/file/d/1oaJYABhzhpyFmVmUXyd2534FdwMmPKO2/view?usp=sharing">
 ISLES-2022-Stroke-MRI-ImageMask-Dataset.zip
-</a> with colorized masks (Stroke:red) which was derived by us from <br><br>
+</a> with colorized masks (Stroke:red), which was derived by us from <br><br>
 <a href="https://zenodo.org/records/7960856#.ZK5or-xBzmE">
 <b>ISLES 2022:A multi-center magnetic resonance imaging stroke lesion segmentation dataset</b>
 </a>
@@ -131,7 +131,7 @@ https://doi.org/10.5281/zenodo.7960856
  If you would like to train this ISLES-2022-Stroke-MRI Segmentation model by yourself,
  please download our PNG dataset 
 <a href="https://drive.google.com/file/d/1oaJYABhzhpyFmVmUXyd2534FdwMmPKO2/view?usp=sharing">
-ISLES-2022-Stroke-MRI-ImageMask-Dataset.zip.
+ISLES-2022-Stroke-MRI-ImageMask-Dataset.zip
 </a>, expand the downloaded, and put it under <b>./dataset</b> folder.
 <br>
 <pre>
